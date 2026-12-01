@@ -1,0 +1,6 @@
+{
+  "name": "AI-OS Engineering Cockpit",
+  "description": "Multi-profile engineering cockpit hosting four multi-year roadmaps across AI Builder, Cloud & Platform DevOps, Network & Security, and The Long Road.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
